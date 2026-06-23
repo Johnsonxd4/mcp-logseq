@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-logseq"
+version = "0.1.0"
+description = "A stdio MCP server for the Logseq local HTTP API."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "httpx>=0.27",
+  "mcp>=1.27,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8",
+  "respx>=0.21",
+]
+
+[project.scripts]
+mcp-logseq = "mcp_logseq.server:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

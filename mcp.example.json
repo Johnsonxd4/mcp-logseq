@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "logseq": {
+      "command": "/absolute/path/to/mcp-logseq/.venv/bin/mcp-logseq",
+      "args": [],
+      "env": {
+        "LOGSEQ_API_TOKEN": "your-token",
+        "LOGSEQ_API_URL": "http://127.0.0.1:12315/api"
+      }
+    }
+  }
+}
+
